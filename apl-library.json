@@ -1,0 +1,20 @@
+{
+  "name": "openmm",
+  "package": "OpenMM",
+  "version": "1.0.0",
+  "title": "مكتبة openmm — مكتبة openmm للغة APL للغة APL",
+  "description": "مكتبة openmm للغة APL. كلمات عربية للغة APL تلف حزمة openmm.",
+  "entry": "openmm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "OpenMM"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openmm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openmm"
+}
